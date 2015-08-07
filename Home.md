@@ -3,26 +3,26 @@ Welcome to the migratory ForthFreak wiki!
 ----
 [Forth]:  
 * [[Software]]  
-** [[ForthSystems]], ForthSystemsAlphabetical Forth Interpreters and Compilers  
-** [[ForthCode]] Sample Code  
-** [[ForthProjects]] Projects looking for activists  
+ * [[ForthSystems]], ForthSystemsAlphabetical Forth Interpreters and Compilers  
+ * [[ForthCode]] Sample Code  
+ * [[ForthProjects]] Projects looking for activists  
 * Hardware  
-** [[ForthCPUs]] Processors  
-** [[ForthBoards]] Boards  
-** [[ForthRobots]] Robotics  
-** [[ForthOtherHardware]] Other Hardware  
+ * [[ForthCPUs]] Processors  
+ * [[ForthBoards]] Boards  
+ * [[ForthRobots]] Robotics  
+ * [[ForthOtherHardware]] Other Hardware  
 * Literature  
-** [[ForthBooks]] Forth Books, Journals and Magazines (online)  
-** [[ForthTutorials]] Tutorials  
-** [[ForthStandards]] Standards  
-** [[ForthBestPractices]] - how to write good code in Forth  
-** [[ForthFAQs]] Frequently Asked Questions  
-** [[ForthHumour]]  
+ * [[ForthBooks]] Forth Books, Journals and Magazines (online)  
+ * [[ForthTutorials]] Tutorials  
+ * [[ForthStandards]] Standards  
+ * [[ForthBestPractices]] - how to write good code in Forth  
+ * [[ForthFAQs]] Frequently Asked Questions  
+ * [[ForthHumour]]  
 * Forth on the net  
-** [[ForthHistory]] History  
-** [[ForthWebsites]] Links  
-** [[ForthCommunities]] Forth Communities  
-** [[ForthWiki]] Other Wikis  
+ * [[ForthHistory]] History  
+ * [[ForthWebsites]] Links  
+ * [[ForthCommunities]] Forth Communities  
+ * [[ForthWiki]] Other Wikis  
 * [[ForthDesignPatterns]] Design Patterns  
 * [[ForthImplementation]] Implementing Forth  
 * [[ForthPeople]] People Involved with Forth  
