@@ -13,7 +13,7 @@ Here you will find interesting, strange, and nice Forth code fragments, aimed to
 
 Forth applications
 
-* VIBE, a VI-like Block Editor
+* [[VIBE]], a VI-like Block Editor
 * MiniSpreadsheet
 * Forth2HTML
 * docforth
