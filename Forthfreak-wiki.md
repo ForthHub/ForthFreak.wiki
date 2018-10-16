@@ -1,5 +1,5 @@
 Welcome to the migratory ForthFreak wiki!  
-[[About]] - WhatIsNew - WikiRelated  
+[[About]] - WhatIsNew - WikiRelated - [[OldWikiPages]] not yet migrated
 ----
 [Forth]:  
 * [[Software]]  
