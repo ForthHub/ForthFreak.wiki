@@ -16,7 +16,7 @@ Forth applications
 * [[VIBE]], a VI-like Block Editor
 * MiniSpreadsheet
 * Forth2HTML
-* [http://www.beroset.com/forth/forth2xml.htm Forth2XML]
+* Forth2XML
 * docforth
 
 Other sources
